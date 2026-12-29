@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"ice","version":"0.2.0","name":"Zug Mod","environment":"*",
+"entrypoints":{"main":["de.icemod.IceMod"]},
+"depends":{"fabricloader":">=0.19.5","minecraft":"~26.3","java":">=25","fabric-api":"*"}}
